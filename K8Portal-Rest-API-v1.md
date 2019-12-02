@@ -115,11 +115,11 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 
 ### 1. Project Management
 #### [Accounts]
-- **[<code>GET</code> /accounts](/accounts/GET_accounts.md)**
-- **[<code>POST</code> /accounts](/accounts/POST_accounts.md)**
-- **[<code>GET</code> /accounts/:accountId](/accounts/GET_accounts_accountId.md)**
-- **[<code>POST</code> /accounts/:accountId](/accounts/POST_accounts_accountId.md)**
-- **[<code>DELETE</code> /accounts/:accountId](/accounts/DELETE_accounts_accountId.md)**
-- **[<code>GET</code> /accounts/department/:department](/accounts/GET_accounts_department_department.md)**
-- **[<code>GET</code> /accounts/type/:type](/accounts/GET_accounts_type_type.md)**
-- **[<code>POST</code> /accounts/search/filter](/accounts/POST_accounts_search_filter.md)**
+- **[<code>GET</code> /accounts](GET_accounts.md)**
+- **[<code>POST</code> /accounts](POST_accounts.md)**
+- **[<code>GET</code> /accounts/:accountId](GET_accounts_accountId.md)**
+- **[<code>POST</code> /accounts/:accountId](POST_accounts_accountId.md)**
+- **[<code>DELETE</code> /accounts/:accountId](DELETE_accounts_accountId.md)**
+- **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)**
+- **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)**
+- **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)**
