@@ -46,7 +46,7 @@ REST API endpoint to request a token based on the supplied user email and passwo
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Content:** 
     ```no-highlight
     {
