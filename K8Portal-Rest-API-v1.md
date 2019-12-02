@@ -39,8 +39,8 @@ REST API endpoint to request a token based on the supplied user email and passwo
 
   ```no-highlight
   {
-     "email" : "test",
-     "password" : "test"
+     "email" : "test@k8appliedinnovations.ph",
+     "password" : "password123"
   }
   ```
 
