@@ -110,9 +110,13 @@ If invalid token value or no authorization header exist then the error response 
 ## API Endpoints
 The following endpoints are the functionalities of K8Portal and subdivided by module.
 
-### [Project Management]
+### 1. Project Management
 #### [Accounts]
-- **[<code>GET</code> Accounts list](/accounts/GET_list.md)**
-- **[<code>GET</code> Account](/accounts/GET_id.md)**
-- **[<code>GET</code> Account Plans list](/plans/GET_list.md)**
-- **[<code>GET</code> Account Plan](/plans/GET_id.md)**
+- **[<code>GET</code> /accounts](/accounts/GET_accounts.md)**
+- **[<code>POST</code> /accounts](/accounts/POST_accounts.md)**
+- **[<code>GET</code> /accounts/:accountId](/accounts/GET_accounts_accountId.md)**
+- **[<code>POST</code> /accounts/:accountId](/accounts/POST_accounts_accountId.md)**
+- **[<code>DELETE</code> /accounts/:accountId](/accounts/DELETE_accounts_accountId.md)**
+- **[<code>GET</code> /accounts/department/:department](/accounts/GET_accounts_department_department.md)**
+- **[<code>GET</code> /accounts/type/:type](/accounts/GET_accounts_type_type.md)**
+- **[<code>POST</code> /accounts/search/filter](/accounts/POST_accounts_search_filter.md)**
