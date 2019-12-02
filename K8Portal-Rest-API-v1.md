@@ -20,7 +20,7 @@ http://portal.boldbusiness.com/api/v1/
 ```
 
 ## Authentication
-**Step 1: Requesting the Token**
+**Step 1: Requesting the Token** <br />
 REST API endpoint to request a token based on the supplied user email and password. Returns a token that valid for 7 days by default.
 
 * **URL:**
@@ -50,7 +50,7 @@ REST API endpoint to request a token based on the supplied user email and passwo
   * **Content:**
     ```no-highlight
     {
-       "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG58"
+       "token" : "1yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG52"
     }
     ```
  
@@ -66,3 +66,13 @@ REST API endpoint to request a token based on the supplied user email and passwo
     }
     ```
 
+**Step 2: Providing the Token with Subsequent Requests** <br />
+The supply the retrieved token in the header to call to a different REST API endpoint.
+
+* **Header:**
+
+  ```no-highlight
+  | KEY  | VALUE |
+  | ------------- | ------------- |
+  | Authorization | Bearer 1yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG52 |
+  ```
