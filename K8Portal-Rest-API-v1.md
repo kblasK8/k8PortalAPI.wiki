@@ -7,7 +7,7 @@ K8Portal is a REST API that receives and sends data to manage K8 Applied Innovat
 ## Tech stack
 - ExpressJS - NodeJS framework used for routing, receiving and sending data
 - MongoDB - a NoSQL Database
-- NGINX - HTTP server to serve a proxy server for NodeJS and serve the frontend web pages
+- NGINX - HTTP web server to serve a proxy for NodeJS and render the frontend web pages.
 - NodeJS - Runtime backend server for javascript
 - NPM - Node Package Manager
 - PM2 - Daemon process manager for NodeJS
