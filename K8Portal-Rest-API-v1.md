@@ -56,10 +56,13 @@ REST API endpoint to request a token based on the supplied user email and passwo
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
-
-  OR
-
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
+    **Content:** 
+    ```no-highlight
+    {
+       "statusCode": 401,
+       "error": true,
+       "msg": "Invalid credentials."
+    }
+    ```
+
