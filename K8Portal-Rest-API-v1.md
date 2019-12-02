@@ -23,7 +23,7 @@ http://portal.boldbusiness.com/api/v1/
 **Step 1: Requesting the Token**
 REST API endpoint to request a token based on the supplied user email and password. Returns a token that valid for 7 days by default.
 
-* **URL**
+* **URL:**
 
   /login
 
@@ -31,11 +31,11 @@ REST API endpoint to request a token based on the supplied user email and passwo
 
   `POST`
   
-*  **URL Params**
+*  **URL Params:**
 
    None
 
-* **Data Params**
+* **Data Params:**
 
   ```no-highlight
   {
@@ -46,8 +46,8 @@ REST API endpoint to request a token based on the supplied user email and passwo
 
 * **Success Response:**
 
-  * **Code:** 200 OK <br />
-    **Content:** 
+  * **Code:** 200 OK
+  * **Content:**
     ```no-highlight
     {
        "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG58"
@@ -56,8 +56,8 @@ REST API endpoint to request a token based on the supplied user email and passwo
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** 
+  * **Code:** 401 UNAUTHORIZED
+  * **Content:**
     ```no-highlight
     {
        "statusCode": 401,
