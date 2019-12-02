@@ -33,23 +33,26 @@ REST API endpoint to request a token based on the supplied user email and passwo
   
 *  **URL Params**
 
-  None
+   None
 
 * **Data Params**
 
- ```no-highlight
-
- {
-	"email" : "test",
-	"password" : "test"
- }
-
- ```
+  ```no-highlight
+  {
+     "email" : "test",
+     "password" : "test"
+  }
+  ```
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+    **Content:** 
+    ```no-highlight
+    {
+       "token" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG58"
+    }
+    ```
  
 * **Error Response:**
 
