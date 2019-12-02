@@ -106,3 +106,13 @@ If invalid token value or no authorization header exist then the error response 
        "msg": "Forbidden. No authorization token."
     }
     ```
+
+## API Endpoints
+The following endpoints are the functionalities of K8Portal and subdivided by module.
+
+### [Project Management]
+#### [Accounts]
+- **[<code>GET</code> Accounts list](/accounts/GET_list.md)**
+- **[<code>GET</code> Account](/accounts/GET_id.md)**
+- **[<code>GET</code> Account Plans list](/plans/GET_list.md)**
+- **[<code>GET</code> Account Plan](/plans/GET_id.md)**
