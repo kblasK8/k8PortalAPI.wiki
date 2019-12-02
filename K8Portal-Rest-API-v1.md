@@ -77,8 +77,8 @@ REST API endpoint to request a token based on the supplied user email and passwo
 **Step 2: Providing the Token with Subsequent Requests** <br />
 Supply the retrieved token from the /login endpoint and input it in the header as the authorization bearer to call to a different REST API endpoint.
 
-Format:
-Authorization : Bearer <token>
+Format: <br />
+Authorization : Bearer \<token\>
 
 * **Header:**
 
