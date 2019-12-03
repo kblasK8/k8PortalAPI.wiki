@@ -128,14 +128,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
 - **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
 - **[<code>GET</code> /departments/:departmentId](GET_departments_departmentId.md)** - Returns a single department information.
-- **[<code>PUT</code> /departments/:departmentId](POST_departments_departmentId.md)** - Update department information.
-- **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
-
-#### [Departments]
-- **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
-- **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
-- **[<code>GET</code> /departments/:departmentId](GET_departments_departmentId.md)** - Returns a single department information.
-- **[<code>PUT</code> /departments/:departmentId](POST_departments_departmentId.md)** - Update department information.
+- **[<code>PUT</code> /departments/:departmentId](PUT_departments_departmentId.md)** - Update department information.
 - **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
 
 #### [IDP]
