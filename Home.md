@@ -123,3 +123,10 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)** - Returns all user under a specific department.
 - **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
 - **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
+
+#### [Departments]
+- **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
+- **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
+- **[<code>GET</code> /departments/:departmentId](GET_departments_departmentId.md)** - Returns a single department information.
+- **[<code>POST</code> /departments/:departmentId](POST_departments_departmentId.md)** - Update department information.
+- **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
