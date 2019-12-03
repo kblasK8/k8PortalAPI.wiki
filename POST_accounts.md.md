@@ -5,7 +5,9 @@
 Create a user account.
 
 ## Header
-
+| KEY  | VALUE |
+| ------------- | ------------- |
+| Content-Type | application/json |
 
 ## Parameters
 Field | Data Type | Required | Description
@@ -21,7 +23,6 @@ password | string | Y | User's password. Alphanumeric and minimum of 8 character
 shift | string | N | Work shift ['GY', 'MID'].
 type | string | N | User type ['Admin', 'HR', 'Team Lead', 'Manager', 'User'].
 status | string | N | User account status ['Enabled', 'Disabled']. Default is 'Enabled'.
-profilePhoto | Binary | N | User profile photo.
 
 ## Example
 ### Request
