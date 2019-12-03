@@ -30,27 +30,9 @@ None
         "last_name": "Blas",
         "job_role": "Angular Developer",
         "department": "Development",
-        "email": "test",
+        "email": "test@k8appliedinnovation.ph",
         "created_date": "2019-07-24T00:14:17.021Z",
         "profilePhoto": "uploads/73eea5e3b715106854d69a5a1770573346f3757402058fc4a1f7c8d0f41d4fdf.png"
-    },
-    {
-        "shift": [
-            "MID"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
-        "_id": "5d39d027064343668824a0bd",
-        "first_name": "Anj",
-        "last_name": "Perez",
-        "job_role": "Video Producer Lead",
-        "department": "Video",
-        "email": "mperez@k8appliedinnovation.ph",
-        "created_date": "2019-07-25T15:52:07.514Z"
     },
     {
         "shift": [
@@ -126,42 +108,6 @@ None
     },
     {
         "shift": [
-            "GY"
-        ],
-        "type": [
-            "Admin"
-        ],
-        "status": [
-            "Enabled"
-        ],
-        "_id": "5d4b034fc220e44d11f7e665",
-        "first_name": "Manuel",
-        "last_name": "Siocon",
-        "job_role": "Lead",
-        "department": "SEO",
-        "email": "msiocon@boldbusiness.com",
-        "created_date": "2019-08-07T16:58:55.849Z"
-    },
-    {
-        "shift": [
-            "GY"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
-        "_id": "5d4cc42db04b2c72f3b1a44c",
-        "first_name": "Rosli",
-        "last_name": "Ali",
-        "job_role": "Illustrator",
-        "department": "Illustrator",
-        "email": "ros",
-        "created_date": "2019-08-09T00:54:05.053Z"
-    },
-    {
-        "shift": [
             "MID"
         ],
         "type": [
@@ -206,24 +152,6 @@ None
         "status": [
             "Enabled"
         ],
-        "_id": "5d722e9d0ca0e7703176ee75",
-        "first_name": "Viktor",
-        "last_name": "Toledo",
-        "job_role": "Script Writer",
-        "department": "Video",
-        "email": "vtoledo@k8appliedinnovation.ph",
-        "created_date": "2019-09-06T10:02:05.663Z"
-    },
-    {
-        "shift": [
-            "MID"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
         "_id": "5d7678a30ca0e7703176ee76",
         "first_name": "Joy",
         "last_name": "Clarin",
@@ -242,24 +170,6 @@ None
         "status": [
             "Enabled"
         ],
-        "_id": "5d77bf2a0ca0e7703176ee78",
-        "first_name": "Lore",
-        "last_name": "Perez",
-        "job_role": "SR QA Engineer",
-        "department": "Quality Assurance",
-        "email": "lperez@k8appliedinnovation.ph",
-        "created_date": "2019-09-10T15:20:10.816Z"
-    },
-    {
-        "shift": [
-            "MID"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
         "_id": "5d790fad0ca0e7703176ee83",
         "first_name": "Christine",
         "last_name": "Sese",
@@ -267,24 +177,6 @@ None
         "department": "Development",
         "email": "csese@k8appliedinnovation.ph",
         "created_date": "2019-09-11T15:15:57.914Z"
-    },
-    {
-        "shift": [
-            "GY"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
-        "_id": "5dd7d3c4a7dcfa5f28aaaebc",
-        "first_name": "Melvin",
-        "last_name": "Clomata",
-        "job_role": "Business Excellence",
-        "department": "Development",
-        "email": " mclomata@k8appliedinnovation.ph",
-        "created_date": "2019-11-22T12:25:40.258Z"
     }
 ]
 ```
