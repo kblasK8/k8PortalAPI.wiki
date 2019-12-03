@@ -1,4 +1,4 @@
-# Account
+# API Endpoint
 
     POST /accounts
     
