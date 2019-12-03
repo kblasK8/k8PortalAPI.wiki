@@ -130,3 +130,17 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /departments/:departmentId](GET_departments_departmentId.md)** - Returns a single department information.
 - **[<code>PUT</code> /departments/:departmentId](POST_departments_departmentId.md)** - Update department information.
 - **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
+
+#### [Departments]
+- **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
+- **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
+- **[<code>GET</code> /departments/:departmentId](GET_departments_departmentId.md)** - Returns a single department information.
+- **[<code>PUT</code> /departments/:departmentId](POST_departments_departmentId.md)** - Update department information.
+- **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
+
+#### [IDP]
+- **[<code>GET</code> /idp](GET_idp.md)** - Returns all IDPs.
+- **[<code>POST</code> /idp](POST_idp.md)** - Create an IDP.
+- **[<code>GET</code> /idp/:idpId](GET_idp_idpId.md)** - Returns a single IDP information.
+- **[<code>PUT</code> /idp/:idpId](POST_idp_idpId.md)** - Update an IDP information.
+- **[<code>DELETE</code> /idp/:idpId](DELETE_idp_idpId.md)** - Delete an IDP.
