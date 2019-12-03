@@ -1,11 +1,13 @@
 # API Endpoint
 
-    POST /accounts/:id
+    GET /accounts/:id
     
-Returns a single user information
+Returns a single user information.
 
 ## Header
-
+Key | Value
+--- | ---
+Authorization | Bearer <token>
 
 ## Parameters
 Field | Description 
