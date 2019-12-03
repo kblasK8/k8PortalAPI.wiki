@@ -12,7 +12,7 @@ Content-Type | application/json
 
 ## Parameters
 Field | Description
---- | --- | --- | ---
+--- | ---
 :departmentId | Department unique ID.
 
 Field | Data Type | Required | Description
