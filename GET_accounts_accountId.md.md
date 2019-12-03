@@ -7,7 +7,7 @@ Returns a single user information.
 ## Header
 Key | Value
 --- | ---
-Authorization | Bearer <token>
+Authorization | Bearer \<token\>
 
 ## Parameters
 Field | Description 
