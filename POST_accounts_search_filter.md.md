@@ -2,7 +2,7 @@
 
     POST /accounts/search/filter
     
-Search user based on user's attributes.
+Search user based on user's attributes. Can return multiple values.
 
 ## Header
 Key | Value
