@@ -1,4 +1,4 @@
-# Endpoint
+# API Endpoint
 
     GET /accounts
     
