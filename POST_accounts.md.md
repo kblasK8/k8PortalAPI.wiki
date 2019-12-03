@@ -5,9 +5,7 @@
 Create a user account.
 
 ## Header
-| KEY  | VALUE |
-| ------------- | ------------- |
-| Content-Type | application/json |
+
 
 ## Parameters
 Field | Data Type | Required | Description
@@ -25,11 +23,46 @@ type | string | N | User type ['Admin', 'HR', 'Team Lead', 'Manager', 'User'].
 status | string | N | User account status ['Enabled', 'Disabled']. Default is 'Enabled'.
 
 ## Example
-### Request
+### Request URL
 
     http://portal.boldbusiness.com/api/v1/accounts
 
+### Request Body
+``` json
+    {
+        "first_name" : "Juan",
+        "middle_name" : "Dalisay",
+        "last_name" : "Balagtas",
+        "suffix_name" : "Jr.",
+        "job_role" : "Angular Developer",
+        "department" : "Development",
+        "email" : "test@k8appliedinnovation.ph",
+        "password" : "testpassword123",
+        "shift" : "GY",
+        "type" : "User"
+    }
+```
+
 ### Response
 ``` json
-
+    {
+        "shift": [
+            "GY"
+        ],
+        "type": [
+            "User"
+        ],
+        "status": [
+            "Enabled"
+        ],
+        "_id": "5de69d1550ef6781c06f7acc",
+        "first_name": "Juan",
+        "middle_name": "Dalisay",
+        "last_name": "Balagtas",
+        "suffix_name": "Jr.",
+        "job_role": "Angular Developer",
+        "department": "Development",
+        "email": "test@k8appliedinnovation.ph",
+        "created_date": "2019-12-03T17:36:21.318Z"
+    }
 ```
