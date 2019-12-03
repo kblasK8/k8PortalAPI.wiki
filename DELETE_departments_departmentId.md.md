@@ -11,7 +11,7 @@ Authorization | Bearer \<token\>
 
 ## Parameters
 Field | Description
---- | --- | --- | ---
+--- | ---
 :departmentId | Department unique ID.
 
 ## Example
