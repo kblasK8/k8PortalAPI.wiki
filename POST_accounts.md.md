@@ -48,24 +48,24 @@ status | string | N | User account status ['Enabled', 'Disabled']. Default is 'E
 
 ### Response
 ``` json
-    {
-        "shift": [
-            "GY"
-        ],
-        "type": [
-            "User"
-        ],
-        "status": [
-            "Enabled"
-        ],
-        "_id": "5de69d1550ef6781c06f7acc",
-        "first_name": "Juan",
-        "middle_name": "Dalisay",
-        "last_name": "Balagtas",
-        "suffix_name": "Jr.",
-        "job_role": "Angular Developer",
-        "department": "Development",
-        "email": "test@k8appliedinnovation.ph",
-        "created_date": "2019-12-03T17:36:21.318Z"
-    }
+{
+    "shift": [
+        "GY"
+    ],
+    "type": [
+        "User"
+    ],
+    "status": [
+        "Enabled"
+    ],
+    "_id": "5de69d1550ef6781c06f7acc",
+    "first_name": "Juan",
+    "middle_name": "Dalisay",
+    "last_name": "Balagtas",
+    "suffix_name": "Jr.",
+    "job_role": "Angular Developer",
+    "department": "Development",
+    "email": "test@k8appliedinnovation.ph",
+    "created_date": "2019-12-03T17:36:21.318Z"
+}
 ```
