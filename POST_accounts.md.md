@@ -32,18 +32,18 @@ status | string | N | User account status ['Enabled', 'Disabled']. Default is 'E
 
 ### Request Body
 ``` json
-    {
-        "first_name" : "Juan",
-        "middle_name" : "Dalisay",
-        "last_name" : "Balagtas",
-        "suffix_name" : "Jr.",
-        "job_role" : "Angular Developer",
-        "department" : "Development",
-        "email" : "test@k8appliedinnovation.ph",
-        "password" : "testpassword123",
-        "shift" : "GY",
-        "type" : "User"
-    }
+{
+    "first_name" : "Juan",
+    "middle_name" : "Dalisay",
+    "last_name" : "Balagtas",
+    "suffix_name" : "Jr.",
+    "job_role" : "Angular Developer",
+    "department" : "Development",
+    "email" : "test@k8appliedinnovation.ph",
+    "password" : "testpassword123",
+    "shift" : "GY",
+    "type" : "User"
+}
 ```
 
 ### Response
