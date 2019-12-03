@@ -1,6 +1,6 @@
 # API Endpoint
 
-    DELETE /accounts/department/:department
+    GET /accounts/department/:department
     
 Disable user account.
 
