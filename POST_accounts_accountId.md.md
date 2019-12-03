@@ -38,18 +38,12 @@ profilePhoto | string | N | User account profile photo.
 
 ### Request Body
 ``` json
-    {
-        "first_name" : "Juan",
-        "middle_name" : "Dalisay",
-        "last_name" : "Balagtas",
-        "suffix_name" : "Jr.",
-        "job_role" : "Angular Developer",
-        "department" : "Development",
-        "email" : "test@k8appliedinnovation.ph",
-        "password" : "testpassword123",
-        "shift" : "GY",
-        "type" : "User"
-    }
+{
+    "job_role" : "Illustrator Artist",
+    "department" : "Graphics",
+    "shift" : "MID",
+    "profilePhoto" : \<Binary file>
+}
 ```
 
 ### Response
@@ -67,10 +61,10 @@ profilePhoto | string | N | User account profile photo.
     "_id": "5da4f8653c112c4620da6b62",
     "first_name": "juander",
     "last_name": "pedro",
-    "job_role": "test",
-    "department": "Video",
+    "job_role": "Illustrator Artist",
+    "department": "Graphics",
     "email": "test",
     "created_date": "2019-10-14T22:36:21.119Z",
-    "profilePhoto": "uploads/535e6198c53e6d6f758b41118e481ee898a184a27c7d740c0375431a4493d54d.jpg"
+    "profilePhoto": "uploads/12cf34a9ff0863fd59eb2ede016fd201e198d315484c031abaa1ab6875afbef2.png"
 }
 ```
