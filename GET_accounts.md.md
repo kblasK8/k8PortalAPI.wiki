@@ -4,6 +4,11 @@
     
 Returns all user accounts.
 
+## Header
+Key | Value
+--- | ---
+Authorization | Bearer \<token\>
+
 ## Parameters
 None
 
