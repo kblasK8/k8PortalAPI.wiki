@@ -34,7 +34,7 @@ status | string | N | User account status ['Enabled', 'Disabled']. Default is 'E
 ### Request Body
 ``` json
 {
-"last_name" : "Ali"
+    "last_name" : "Ali"
 }
 ```
 
