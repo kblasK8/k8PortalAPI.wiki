@@ -119,7 +119,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>POST</code> /accounts](POST_accounts.md)** - Create a user account.
 - **[<code>GET</code> /accounts/:accountId](GET_accounts_accountId.md)** - Returns a single user information.
 - **[<code>POST</code> /accounts/:accountId](POST_accounts_accountId.md)** - Update user account information.
-- **[<code>DELETE</code> /accounts/:accountId](DELETE_accounts_accountId.md)**
-- **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)**
-- **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)**
-- **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)**
+- **[<code>DELETE</code> /accounts/:accountId](DELETE_accounts_accountId.md)** - Disable user account.
+- **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)** - Returns all user under a specific department.
+- **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
+- **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
