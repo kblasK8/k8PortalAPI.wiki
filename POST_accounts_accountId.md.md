@@ -42,7 +42,7 @@ profilePhoto | string | N | User account profile photo.
     "job_role" : "Illustrator Artist",
     "department" : "Graphics",
     "shift" : "MID",
-    "profilePhoto" : \<Binary file>
+    "profilePhoto" : \<Binary file\>
 }
 ```
 
