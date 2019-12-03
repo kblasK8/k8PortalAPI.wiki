@@ -13,7 +13,7 @@ Authorization | Bearer \<token\>
 
 Field | Description
 --- | ---
-:department | Department name. Can be multiple value separated by comma(,),
+:department | Department name. Can be multiple value separated by comma(,).
 
 ## Example
 ### Request URL
