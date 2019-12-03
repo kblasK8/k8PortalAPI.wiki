@@ -14,7 +14,7 @@ K8Portal is a REST API that receives and sends data to manage K8 Applied Innovat
 
 ## API Versioning
 The first part of the URI path specifies the API version you wish to access in the format `v{version_number}`. 
-For example, version 1 of the API (most current) is accessible via:
+For example, version 1 of the API is accessible via:
 ```no-highlight
 http://portal.boldbusiness.com/api/v1/
 ```
