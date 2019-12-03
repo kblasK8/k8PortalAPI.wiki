@@ -1,6 +1,6 @@
 # API Endpoint
 
-    GET  /departments/:departmentId
+    GET /departments/:departmentId
     
 Returns a single department information.
 
