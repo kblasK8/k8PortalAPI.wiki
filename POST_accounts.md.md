@@ -7,6 +7,7 @@ Create a user account.
 ## Header
 Key | Value
 --- | ---
+Authorization | Bearer <token>
 Content-Type | application/json
 
 ## Parameters
