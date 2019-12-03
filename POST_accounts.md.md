@@ -5,7 +5,9 @@
 Create a user account.
 
 ## Header
-
+Key | Value
+--- | ---
+Content-Type | application/json
 
 ## Parameters
 Field | Data Type | Required | Description
