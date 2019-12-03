@@ -13,7 +13,7 @@ Content-Type | multipart/form-data
 ## Parameters
 
 Field | Description
---- | --- | --- | ---
+--- | ---
 :id | User unique ID.
 
 Field | Data Type | Required | Description
