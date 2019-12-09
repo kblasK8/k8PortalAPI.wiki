@@ -135,5 +135,5 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /idp](GET_idp.md)** - Returns all IDPs.
 - **[<code>POST</code> /idp](POST_idp.md)** - Create an IDP.
 - **[<code>GET</code> /idp/:idpId](GET_idp_idpId.md)** - Returns a single IDP information.
-- **[<code>PUT</code> /idp/:idpId](POST_idp_idpId.md)** - Update an IDP information.
+- **[<code>PUT</code> /idp/:idpId](PUT_idp_idpId.md)** - Update an IDP information.
 - **[<code>DELETE</code> /idp/:idpId](DELETE_idp_idpId.md)** - Delete an IDP.
