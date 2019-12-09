@@ -132,7 +132,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>DELETE</code> /departments/:departmentId](DELETE_departments_departmentId.md)** - Delete a department.
 
 #### [IDP]
-- **[<code>GET</code> /idp](GET_idp.md)** - Returns all IDPs.
+- **[<code>GET</code> /idp](GET_idp.md)** - Returns all employee IDP records.
 - **[<code>POST</code> /idp](POST_idp.md)** - Create an IDP.
 - **[<code>GET</code> /idp/:idpId](GET_idp_idpId.md)** - Returns a single IDP information.
 - **[<code>PUT</code> /idp/:idpId](PUT_idp_idpId.md)** - Update an IDP information.
