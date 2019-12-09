@@ -11,7 +11,6 @@ Authorization | Bearer \<token\>
 Content-Type | application/json
 
 ## Parameters
-## Parameters
 Field | Description
 --- | ---
 :idpId | IDP unique ID.
