@@ -143,3 +143,14 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /leave-request/:leaveRequestId](GET_leaveRequest_leaveRequestId.md)** - Returns all leave requests of a single user.
 - **[<code>PUT</code> /leave-request/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
 - **[<code>DELETE</code> /leave-request/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
+
+#### [Project]
+- **[<code>GET</code> /projects](GET_projects.md)** - Returns all project list.
+- **[<code>POST</code> /projects](POST_projects.md)** - Create a project
+- **[<code>GET</code> /projects/:projectId](GET_projects_projectId.md)** - Return a single project information.
+- **[<code>PUT</code> /projects/:projectId](PUT_projects_projectId.md)** - Update project information.
+- **[<code>DELETE</code> /projects/:projectId](DELETE_projects_projectId.md)** - Delete a project.
+- **[<code>POST</code> /projectsFilter](POST_projectsFilter.md)** - Search a project.
+- **[<code>GET</code> /projects/page/:pageNo/:perPage](GET_projects_page_pageNo_perPage.md)** - Returns all project list with pagination.
+- **[<code>GET</code> /projects/child/:projectId](GET_projects_child_projectId.md)** - Returns all child projects of a specific project.
+- **[<code>POST</code> /projects/child/:projectId](POST_projects_child_projectId.md)** - Create a child project of a specific project.
