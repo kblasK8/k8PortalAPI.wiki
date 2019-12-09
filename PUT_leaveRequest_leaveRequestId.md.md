@@ -11,6 +11,10 @@ Authorization | Bearer \<token\>
 Content-Type | application/json
 
 ## Parameters
+Field | Description
+--- | ---
+:leaveRequestId | Leave request unique ID.
+
 Field | Data Type | Required | Description
 --- | --- | --- | ---
 type | string | Y | Leave type<br>['Vacation Leave', 'Sick Leave', 'Half Day (AM)', 'Half Day (PM)', 'Emergency Leave', 'Emergency Leave (AM)'']
