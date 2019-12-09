@@ -133,10 +133,10 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 
 #### [IDP]
 - **[<code>GET</code> /idp](GET_idp.md)** - Returns all employee IDP records.
-- **[<code>POST</code> /idp](POST_idp.md)** - Create an IDP.
-- **[<code>GET</code> /idp/:idpId](GET_idp_idpId.md)** - Returns a single IDP information.
-- **[<code>PUT</code> /idp/:idpId](PUT_idp_idpId.md)** - Update an IDP information.
-- **[<code>DELETE</code> /idp/:idpId](DELETE_idp_idpId.md)** - Delete an IDP.
+- **[<code>POST</code> /idp](POST_idp.md)** - Create user's IDP.
+- **[<code>GET</code> /idp/:idpId](GET_idp_idpId.md)** - Return user's IDP record.
+- **[<code>PUT</code> /idp/:idpId](PUT_idp_idpId.md)** - Update user's IDP.
+- **[<code>DELETE</code> /idp/:idpId](DELETE_idp_idpId.md)** - Delete user's IDP record.
 
 #### [Leave Request]
 - **[<code>POST</code> /leave-request](POST_leaveRequest.md)** - Create a user leave request.
