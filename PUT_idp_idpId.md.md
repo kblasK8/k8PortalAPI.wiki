@@ -1,6 +1,6 @@
 # API Endpoint
 
-    POST /idp/:idpId
+    PUT /idp/:idpId
     
 Update user's IDP.
 
