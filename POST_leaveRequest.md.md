@@ -13,16 +13,16 @@ Content-Type | application/json
 ## Parameters
 Field | Data Type | Required | Description
 --- | --- | --- | ---
-type | string | Y | Leave type<br>(Vacation Leave, Sick Leave, Half Day (AM), Half Day (PM), Emergency Leave, Emergency Leave (AM))
+type | string | Y | Leave type<br>['Vacation Leave', 'Sick Leave', 'Half Day (AM)', 'Half Day (PM)', 'Emergency Leave', 'Emergency Leave (AM)'']
 start_date | date | Y | Leave start date
 end_date | date |  Y | Leave end date
-time_off | string | Y | Leave time off<br>(Unpaid, Paid)
+time_off | string | Y | Leave time off<br>['Unpaid', 'Paid']
 remarks | string | Y | Leave description or remarks
 approver | string | Y | User's leave approver name
 approver_id | string | Y | User's leave approver ID
 requestor | string | Y | User's requestor name
 requestor_id | string | Y | User's unique ID
-status | string | Y | Leave status name<br>(Pending, Approved, Declined, Voided)
+status | string | Y | Leave status name<br>['Pending', 'Approved', 'Declined', 'Voided']
 
 ## Example
 ### Request URL
