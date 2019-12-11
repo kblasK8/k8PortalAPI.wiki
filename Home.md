@@ -115,6 +115,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 
 ### 1. Project Management
 #### [Accounts]
+- **[<code>GET</code> /accounts/me](GET_accounts_me.md)** - Returns account information based on token.
 - **[<code>GET</code> /accounts](GET_accounts.md)** - Returns all user accounts.
 - **[<code>POST</code> /accounts](POST_accounts.md)** - Create a user account.
 - **[<code>GET</code> /accounts/:accountId](GET_accounts_accountId.md)** - Returns a single user information.
