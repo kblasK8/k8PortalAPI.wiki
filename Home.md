@@ -87,7 +87,7 @@ Authorization : Bearer \<token\>
   | Authorization | Bearer 1yJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI1ZGE0Zjg2NTNjMTEyYzQ2MjBkYTZiNjIiLCJmaXJzdF9uYW1lIjoianVhbmRlciIsImxhc3RfbmFtZSI6InBlZHJvIiwiZW1haWwiOiJ0ZXN0IiwiaWF0IjoxNTc0ODc3OTM4LCJleHAiOjE1NzU0ODI3Mzh9.IVp5FUDRPfrXCliE6IkjS_9pnhbVmIeSPOTGGQNcG52 |
 
 * **Error Response:**
-If invalid token value or no authorization header exist then the error response below are the following
+If invalid token value, no authorization header exist or disabled account then the error response below are the following
 
   * **Code:** 403 FORBIDDEN
   * **Content:**
