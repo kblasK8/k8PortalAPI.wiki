@@ -109,6 +109,17 @@ If invalid token value or no authorization header exist then the error response 
        "msg": "Forbidden. No authorization token."
     }
     ```
+  or
+
+  * **Code:** 401 Unauthorized
+  * **Content:**
+    ```no-highlight
+    {
+       "statusCode": 401,
+       "error": true,
+       "msg": "Unauthorized account."
+    }
+    ```
 
 ## API Endpoints
 The following endpoints are the functionalities of K8Portal and subdivided by module.
