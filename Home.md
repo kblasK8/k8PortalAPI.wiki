@@ -158,7 +158,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 
 #### [Project]
 - **[<code>GET</code> /projects](GET_projects.md)** - Returns all project list.
-- **[<code>POST</code> /projects](POST_projects.md)** - Create a project
+- **[<code>POST</code> /projects](POST_projects.md)** - Create a project.
 - **[<code>GET</code> /projects/:projectId](GET_projects_projectId.md)** - Return a single project information.
 - **[<code>PUT</code> /projects/:projectId](PUT_projects_projectId.md)** - Update project information.
 - **[<code>DELETE</code> /projects/:projectId](DELETE_projects_projectId.md)** - Delete a project.
