@@ -19,7 +19,7 @@ Field | Description
 ## Example
 ### Request URL
 
-    http://portal.boldbusiness.com/api/v1//projects/page/1/5
+    http://portal.boldbusiness.com/api/v1/projects/page/1/5
 
 ### Response
 ``` json
