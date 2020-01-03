@@ -166,3 +166,12 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /projects/page/:pageNo/:perPage](GET_projects_page_pageNo_perPage.md)** - Returns all project list with pagination.
 - **[<code>GET</code> /projects/child/:projectId](GET_projects_child_projectId.md)** - Returns all child projects of a specific project.
 - **[<code>POST</code> /projects/child/:projectId](POST_projects_child_projectId.md)** - Create a child project of a specific project.
+
+#### [Requirements]
+- **[<code>POST</code> /requirements/viewfolder](POST_requirements_viewfolder.md)** - Show all files of a target folder.
+- **[<code>POST</code> /requirements/folder](POST_requirements_folder.md)** - Create a folder.
+- **[<code>DELETE</code> /requirements/folder](DELETE_requirements_folder.md)** - Delete a folder.
+- **[<code>POST</code> /requirements/move](POST_requirements_move.md)** - Move files and folders.
+- **[<code>POST</code> /requirements/search](POST_requirements_search.md)** - Search a file.
+- **[<code>POST</code> /requirements/upload](POST_requirements_upload.md)** - Uploads a file.
+- **[<code>DELETE</code> /requirements/upload](DELETE_requirements_upload.md)** - Delete a file.
