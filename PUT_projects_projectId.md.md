@@ -22,7 +22,6 @@ status | string | N | Project status ['Pending', 'On-Going', 'Closed', 'Done']. 
 department | string |  Y | Project's department name owner.
 description | string | N | Project description
 project_category | string | N | Resource Assignment Category ID.
-child_projects | array | N | Sub projects. The object in this array should be:<br> { "project_id" : "value", "project_type" : "value" } <br> The project_type option values are: ['Enhancement', 'Subproject'].
 client | string | N | Client name
 owner | string | N | Owner name
 lead | string | N | Project team lead
@@ -46,17 +45,7 @@ end_date | string | N | Project end date
     "client" : "Mike Strobo",
     "owner" : "Mike Strobo",
     "start_date" : "2020-02-01 16:00:00.000Z",
-    "end_date" : "2022-11-30 16:00:00.000Z",
-    "child_projects": [
-        {
-            "project_type": "Enhancement",
-            "project_id": "5da4f6c03c112c4620da6b4f"
-        },
-        {
-            "project_type": "Subproject",
-            "project_id": "5da4f7df3c112c4620da6b5c"
-        }
-    ]
+    "end_date" : "2022-11-30 16:00:00.000Z"
 }
 ```
 
@@ -79,24 +68,6 @@ end_date | string | N | Project end date
     "owner": "Mike Strobo",
     "start_date": "2020-02-01T16:00:00.000Z",
     "end_date": "2022-11-30T16:00:00.000Z",
-    "child_projects": [
-        {
-            "project_type": [
-                "Enhancement"
-            ],
-            "date_added": "2020-01-03T17:57:51.586Z",
-            "_id": "5e0f809f62f2f6316c1b2e02",
-            "project_id": "5da4f6c03c112c4620da6b4f"
-        },
-        {
-            "project_type": [
-                "Subproject"
-            ],
-            "date_added": "2020-01-03T17:57:51.586Z",
-            "_id": "5e0f809f62f2f6316c1b2e01",
-            "project_id": "5da4f7df3c112c4620da6b5c"
-        }
-    ],
     "created_date": "2020-01-03T16:44:29.591Z"
 }
 ```
