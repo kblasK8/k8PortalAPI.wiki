@@ -175,3 +175,25 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>POST</code> /requirements/search](POST_requirements_search.md)** - Search a file.
 - **[<code>POST</code> /requirements/upload](POST_requirements_upload.md)** - Uploads a file.
 - **[<code>DELETE</code> /requirements/upload](DELETE_requirements_upload.md)** - Delete a file.
+
+#### [Resource Assignment]
+- **[<code>GET</code> /ra](GET_ra.md)** - Show all resource assignment.
+- **[<code>POST</code> /ra](POST_ra.md)** - Create a resource assignment.
+- **[<code>GET</code> /ra/:raId](GET_ra_raID.md)** - Show data of a specific resource assignment.
+- **[<code>PUT</code> /ra/:raId](PUT_ra_raID.md)** - Update a resource assignment record.
+- **[<code>DELETE</code> /ra/:raId](DELETE_ra_raID.md)** - Delete a resource assignment.
+- **[<code>POST</code> /raFilter](POST_raFilter.md)** - Search a resource assignment.
+
+#### [Resource Assignment Category]
+- **[<code>GET</code> /rac](GET_rac.md)** - Show all resource assignment category.
+- **[<code>POST</code> /rac](POST_rac.md)** - Create a resource assignment category.
+- **[<code>GET</code> /rac/:racId](GET_rac_racID.md)** - Show data of a specific resource assignment category.
+- **[<code>PUT</code> /rac/:racId](PUT_rac_racID.md)** - Update a resource assignment category record.
+- **[<code>DELETE</code> /rac/:racId](DELETE_rac_racID.md)** - Delete a resource assignment category.
+
+#### [Resource Assignment Role]
+- **[<code>GET</code> /rar](GET_rar.md)** - Show all resource assignment role.
+- **[<code>POST</code> /rar](POST_rar.md)** - Create a resource assignment role.
+- **[<code>GET</code> /rar/:rarId](GET_rar_rarID.md)** - Show data of a specific resource assignment role.
+- **[<code>PUT</code> /rar/:rarId](PUT_rar_rarID.md)** - Update a resource assignment role record.
+- **[<code>DELETE</code> /rar/:rarId](DELETE_ra_raID.md)** - Delete a resource assignment role.
