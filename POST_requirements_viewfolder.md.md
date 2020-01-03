@@ -15,7 +15,7 @@ Content-Type | application/json
 Field | Data Type | Required | Description
 --- | --- | --- | ---
 projectID | string | Y | Project ID
-folderPath | string | Y | Folder path. Starting with a forward slash means from root projecct folder.
+folderPath | string | Y | Folder path. Starting with a forward slash means from root project folder.
 
 ## Example
 ### Request URL
