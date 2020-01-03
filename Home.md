@@ -207,3 +207,13 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 
 #### [Uploads]
 - **[<code>GET</code> /uploads/:downloadFile](GET_uploads_downloadFile.md)** - Show or download target file.
+
+#### [Wiki]
+- **[<code>GET</code> /wiki](GET_wiki.md)** - Show all wikis.
+- **[<code>POST</code> /wiki](POST_wiki.md)** - Create a wiki.
+- **[<code>GET</code> /wiki/:wikiId](GET_wiki_wikiId.md)** - Show specific wiki information.
+- **[<code>POST</code> /wiki/:wikiId](POST_wiki_wikiId.md)** - Update wiki or upload a file in wiki.
+- **[<code>DELETE</code> /wiki/:wikiId](DELETE_wiki_wikiId.md)** - Delete a wiki.
+- **[<code>GET</code> /wiki/department/:departmentId/:pageNo/:perPage](GET_wiki_department_departmentId_pageNo_perPage.md)** - Show all wikis per department with pagination.
+- **[<code>POST</code> /wikiFilter](POST_wikiFilter.md)** - Search a wiki.
+- **[<code>DELETE</code> /wiki/:wikiId/:filename](DELETE_wiki_wikiId_filename.md)** - Delete file in a wiki.
