@@ -2,7 +2,7 @@
 
     POST /ra
     
-Show all resource assignment.
+Create a resource assignment.
 
 ## Header
 Key | Value
