@@ -15,7 +15,7 @@ Content-Type | application/json
 Field | Data Type | Required | Description
 --- | --- | --- | ---
 project_id | string | Y | Project ID
-resources | array | Y | Resources assigned to a project. Object is\n { account_id : "user_accound_id", role : "resource_assignment_role_id" }
+resources | array | Y | Resources assigned to a project. Object is<br/> { account_id : "user_accound_id", role : "resource_assignment_role_id" }
 
 ## Example
 ### Request URL
