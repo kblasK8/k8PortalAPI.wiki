@@ -52,8 +52,7 @@ None
         "remarks": "2",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dbf1cb06c6810046ede",
-        "__v": 0
+        "project_id": "5daf6dbf1cb06c6810046ede"
     },
     {
         "priority": [
@@ -86,8 +85,7 @@ None
         "remarks": "1",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dca1cb06c6810046edf",
-        "__v": 0
+        "project_id": "5daf6dca1cb06c6810046edf"
     },
     {
         "priority": [
@@ -120,8 +118,7 @@ None
         "remarks": "3",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dca1cb06c6810046edf",
-        "__v": 0
+        "project_id": "5daf6dca1cb06c6810046edf"
     },
     {
         "priority": [
@@ -154,8 +151,7 @@ None
         "remarks": "3",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dd81cb06c6810046ee0",
-        "__v": 0
+        "project_id": "5daf6dd81cb06c6810046ee0"
     },
     {
         "priority": [
@@ -188,8 +184,7 @@ None
         "remarks": "3",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dd81cb06c6810046ee0",
-        "__v": 0
+        "project_id": "5daf6dd81cb06c6810046ee0"
     },
     {
         "priority": [
@@ -222,8 +217,7 @@ None
         "remarks": "1",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dbf1cb06c6810046ede",
-        "__v": 0
+        "project_id": "5daf6dbf1cb06c6810046ede"
     },
     {
         "priority": [
@@ -256,8 +250,7 @@ None
         "remarks": "3",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dbf1cb06c6810046ede",
-        "__v": 0
+        "project_id": "5daf6dbf1cb06c6810046ede"
     },
     {
         "priority": [
@@ -290,8 +283,7 @@ None
         "remarks": "2",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dca1cb06c6810046edf",
-        "__v": 0
+        "project_id": "5daf6dca1cb06c6810046edf"
     },
     {
         "priority": [
@@ -324,8 +316,7 @@ None
         "remarks": "3",
         "year": "2019",
         "created_date": null,
-        "project_id": "5daf6dd81cb06c6810046ee0",
-        "__v": 0
+        "project_id": "5daf6dd81cb06c6810046ee0"
     }
 ]
 ```
