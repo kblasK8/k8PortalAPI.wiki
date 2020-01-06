@@ -25,11 +25,11 @@ resources | array | Y | Resources assigned to a project. Object is<br/> { accoun
 ### Request Body
 ``` json
 {
-    "project_id" : "5da4f6b33c112c4620da6b4e",
-    "resources" : [
-        { "account_id": "5da4f8653c112c4620da6b62", "role": "5db0cbf5e5931c3e88374873" },
-        { "account_id": "5da4f6923c112c4620da6b4d", "role": "5db0cc04e5931c3e88374874" }
-    ]
+	"project_id" : "5da4f6b33c112c4620da6b4e",
+	"resources" : [
+		{ "account_id": "5da4f8653c112c4620da6b62", "role": "5dc4855f0df12763081abc15" },
+		{ "account_id": "5da4f6923c112c4620da6b4d", "role": "5dc485620df12763081abc16" }
+	]
 }
 ```
 
@@ -40,7 +40,7 @@ resources | array | Y | Resources assigned to a project. Object is<br/> { accoun
     "project_id": "5da4f6b33c112c4620da6b4e",
     "resources": [
         {
-            "_id": "5e135d9876427a58f0c2c8d1",
+            "_id": "5e13645184ae085dacb03c79",
             "account_id": {
                 "shift": [
                     "MID"
@@ -62,10 +62,13 @@ resources | array | Y | Resources assigned to a project. Object is<br/> { accoun
                 "__v": 0,
                 "profilePhoto": "uploads/12cf34a9ff0863fd59eb2ede016fd201e198d315484c031abaa1ab6875afbef2.png"
             },
-            "role": null
+            "role": {
+                "_id": "5dc4855f0df12763081abc15",
+                "name": "Primary"
+            }
         },
         {
-            "_id": "5e135d9876427a58f0c2c8d0",
+            "_id": "5e13645184ae085dacb03c78",
             "account_id": {
                 "shift": [
                     "GY"
@@ -87,9 +90,12 @@ resources | array | Y | Resources assigned to a project. Object is<br/> { accoun
                 "__v": 0,
                 "profilePhoto": "uploads\\5bd58a3d0b450782d670dbabf85066ba4d76b335bd800aa6565b3fe71ca07dc1.png"
             },
-            "role": null
+            "role": {
+                "_id": "5dc485620df12763081abc16",
+                "name": "Secondary"
+            }
         }
     ],
-    "date_created": "2020-01-06T16:17:28.445Z"
+    "date_created": "2020-01-06T16:46:09.298Z"
 }
 ```
