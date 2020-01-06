@@ -77,7 +77,6 @@ Field | Description
             "role": null
         }
     ],
-    "date_created": "2020-01-06T16:17:28.445Z",
-    "__v": 0
+    "date_created": "2020-01-06T16:17:28.445Z"
 }
 ```
