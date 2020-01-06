@@ -13,7 +13,7 @@ Content-Type | application/json
 ## Parameters
 Field | Description
 --- | ---
-:id | desc
+:rarId | Resource Assignment Role ID
 
 Field | Data Type | Required | Description
 --- | --- | --- | ---
