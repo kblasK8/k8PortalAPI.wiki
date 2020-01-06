@@ -196,7 +196,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>POST</code> /rar](POST_rar.md)** - Create a resource assignment role.
 - **[<code>GET</code> /rar/:rarId](GET_rar_rarID.md)** - Show data of a specific resource assignment role.
 - **[<code>PUT</code> /rar/:rarId](PUT_rar_rarID.md)** - Update a resource assignment role record.
-- **[<code>DELETE</code> /rar/:rarId](DELETE_ra_raID.md)** - Delete a resource assignment role.
+- **[<code>DELETE</code> /rar/:rarId](DELETE_rar_raID.md)** - Delete a resource assignment role.
 
 #### [Task]
 - **[<code>GET</code> /tasks](GET_tasks.md)** - Show all tasks.
