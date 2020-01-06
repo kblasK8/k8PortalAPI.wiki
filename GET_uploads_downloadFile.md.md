@@ -18,7 +18,7 @@ Field | Description
 ## Example
 ### Request URL
 
-    http://portal.boldbusiness.com/api/v1/accounts/5da4f8653c112c4620da6b62
+    http://portal.boldbusiness.com/api/v1/uploads/12cf34a9ff0863fd59eb2ede016fd201e198d315484c031abaa1ab6875afbef2.png
 
 ### Response
 
