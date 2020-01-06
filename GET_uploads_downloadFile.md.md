@@ -22,4 +22,4 @@ Field | Description
 
 ### Response
 
-    Image object or file will be downloaded.
+    Image object render or doc file will be downloaded.
