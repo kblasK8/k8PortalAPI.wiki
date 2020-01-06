@@ -12,10 +12,6 @@ Content-Type | application/json
 
 ## Parameters
 
-Field | Description
---- | ---
-:raId | Resource Assignment ID
-
 Field | Data Type | Required | Description
 --- | --- | --- | ---
 project_id | string | Y | Project ID
