@@ -8,7 +8,6 @@ Delete a task.
 Key | Value
 --- | ---
 Authorization | Bearer \<token\>
-Content-Type | application/json
 
 ## Parameters
 Field | Description
