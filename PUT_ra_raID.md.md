@@ -8,6 +8,7 @@ Update a resource assignment record.
 Key | Value
 --- | ---
 Authorization | Bearer \<token\>
+Content-Type | application/json
 
 ## Parameters
 
