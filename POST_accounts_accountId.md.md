@@ -29,7 +29,7 @@ password | string | Y | User's password. Alphanumeric and minimum of 8 character
 shift | string | N | Work shift ['GY', 'MID'].
 type | string | N | User type ['Admin', 'HR', 'Team Lead', 'Manager', 'User'].
 status | string | N | User account status ['Enabled', 'Disabled']. Default is 'Enabled'.
-profilePhoto | string | N | User account profile photo.
+file | binary | N | User account profile photo. Single image file upload only.
 
 ## Example
 ### Request URL
@@ -42,7 +42,7 @@ profilePhoto | string | N | User account profile photo.
     "job_role" : "Illustrator Artist",
     "department" : "Graphics",
     "shift" : "MID",
-    "profilePhoto" : \<Binary file\>
+    "file" : \<Binary file\>
 }
 ```
 
