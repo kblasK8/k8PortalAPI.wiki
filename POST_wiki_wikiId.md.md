@@ -20,7 +20,7 @@ Field | Data Type | Required | Description
 title | string | N | Title name
 department | string | N | Department owner
 author | string | N | Author or creator
-contributors | string | N | Other content contributors. Object is<br /> { account_id : "value" }
+contributors | string | N | Wiki content contributor or updated by.
 type | string | N | Wiki type. Option values are ["parent", "child"].
 content | string | N | Wiki contents
 parentWiki | string | N | If child type, it's parent Wiki ID.
