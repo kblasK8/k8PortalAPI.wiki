@@ -15,7 +15,7 @@ Content-Type | multipart/form-data
 Field | Data Type | Required | Description
 --- | --- | --- | ---
 projectID | string | Y | Project ID
-file | string | Y | File to be uploaded.
+file | binary | Y | File to be uploaded. Single file upload only.
 path | string | Y | Folder path that file to be uploaded.
 
 ## Example
