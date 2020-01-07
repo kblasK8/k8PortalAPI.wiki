@@ -30,12 +30,12 @@ tags | string | N | Wiki tag labels
 ### Request Body
 ``` json
 {
-    "title" : "Wiki test",
-    "author" : "5da4f6923c112c4620da6b4d",
-    "contributor" : "5db73cc48b65046678cc5111",
-    "type" : "parent",
-    "department" : "Development",
-    "content" : "Test content. This is a paragraph."
+    "title": "Wiki test",
+    "author": "5da4f6923c112c4620da6b4d",
+    "contributor": "5db73cc48b65046678cc5111",
+    "type": "parent",
+    "department": "Development",
+    "content": "Test content. This is a paragraph."
 }
 ```
 
