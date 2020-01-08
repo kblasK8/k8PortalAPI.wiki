@@ -25,7 +25,7 @@ comodo | boolean | N | Installed comodo. Option values are ["true", "false"].
 ## Example
 ### Request URL
 
-    http://portal.boldbusiness.com/api/v1/accounts/5da4f8653c112c4620da6b62
+    http://portal.boldbusiness.com/api/v1/assets
 
 ### Request Body
 ``` json
