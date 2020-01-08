@@ -219,6 +219,6 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>DELETE</code> /wiki/:wikiId/:filename](DELETE_wiki_wikiId_filename.md)** - Delete file in a wiki.
 
 ### 2. Inventory Asset Management
-#### [Accounts]
+#### [Assets]
 - **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
 - **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
