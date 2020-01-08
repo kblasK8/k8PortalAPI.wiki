@@ -136,6 +136,10 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
 - **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
 
+#### [Accounts]
+- **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
+- **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
+
 #### [Departments]
 - **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
 - **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
