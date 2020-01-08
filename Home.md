@@ -136,10 +136,6 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
 - **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
 
-#### [Accounts]
-- **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
-- **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
-
 #### [Departments]
 - **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
 - **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
@@ -221,3 +217,8 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /wiki/department/:deptId/:pageNo/:perPage](GET_wiki_department_deptId_pageNo_perPage.md)** - Show wikis of a department with pagination.
 - **[<code>POST</code> /wikiFilter](POST_wikiFilter.md)** - Search a wiki.
 - **[<code>DELETE</code> /wiki/:wikiId/:filename](DELETE_wiki_wikiId_filename.md)** - Delete file in a wiki.
+
+### 2. Inventory Asset Management
+#### [Accounts]
+- **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
+- **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
