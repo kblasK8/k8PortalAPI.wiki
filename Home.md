@@ -222,3 +222,4 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 #### [Assets]
 - **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
 - **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
+- **[<code>PUT</code> /assets](PUT_assets.md)** - Update an asset.
