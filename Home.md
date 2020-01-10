@@ -175,6 +175,7 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>POST</code> /requirements/search](POST_requirements_search.md)** - Search a file.
 - **[<code>POST</code> /requirements/upload](POST_requirements_upload.md)** - Uploads a file.
 - **[<code>DELETE</code> /requirements/upload](DELETE_requirements_upload.md)** - Delete a file.
+- **[<code>POST</code> /requirements/download/:projectID](POST_requirements_download_projectID.md)** - Download requirements file.
 
 #### [Resource Assignment]
 - **[<code>GET</code> /ra](GET_ra.md)** - Show all resource assignment.
