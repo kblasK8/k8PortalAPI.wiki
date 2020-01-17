@@ -16,6 +16,8 @@ Field | Data Type | Required | Description
 --- | --- | --- | ---
 project_id | string | Y | Project ID
 name | string | Y | Task name
+board_id | string | Y | Board ID
+board_col_index | number | N | Board column index. Default value is 0.
 priority | string | N | Task prioritization. Option values are ['Low', 'Medium', 'High'].
 plan_start_date | string | N | Task plan start date
 plan_end_date | string | N | Task plan end date
@@ -37,6 +39,7 @@ quarter | string | Y | Task quarter scope. Option values are ['1st', '2nd', '3rd
 ### Request Body
 ``` json
 {
+    "board_id": "5e21fa962d3f202b150b6783",
     "priority": "Medium",
     "status": "On-Going",
     "quarter": "3rd",
@@ -94,6 +97,8 @@ quarter | string | Y | Task quarter scope. Option values are ['1st', '2nd', '3rd
     "jira_url": "https://boldbusiness.atlassian.net/browse/SAMPLE-187",
     "remarks": "3",
     "year": "2019",
+    "board_id": "5e21fa962d3f202b150b6783",
+    "board_col_index": 0,
     "project_id": "5daf6dd81cb06c6810046ee0",
     "created_date": "2020-01-06T19:02:45.223Z"
 }
