@@ -1,6 +1,6 @@
 # API Endpoint
 
-    DELETE /projects/boards/:projectId/:boardID
+    DELETE /projects/boards/:projectId/:boardId
     
 Delete project board.
 
@@ -13,7 +13,7 @@ Authorization | Bearer \<token\>
 Field | Description
 --- | ---
 :projectId | Project ID
-:boardID | Board ID
+:boardId | Board ID
 
 ## Example
 ### Request URL
