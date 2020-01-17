@@ -10,8 +10,10 @@ Key | Value
 Authorization | Bearer \<token\>
 
 ## Parameters
-
-None
+Field | Description
+--- | ---
+:projectId | Project ID
+:boardID | Board ID
 
 ## Example
 ### Request URL
