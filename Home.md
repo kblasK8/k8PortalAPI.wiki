@@ -166,6 +166,8 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /projects/page/:pageNo/:perPage](GET_projects_page_pageNo_perPage.md)** - Returns all project list with pagination.
 - **[<code>GET</code> /projects/child/:projectId](GET_projects_child_projectId.md)** - Returns all child projects of a specific project.
 - **[<code>POST</code> /projects/child/:projectId](POST_projects_child_projectId.md)** - Create a child project of a specific project.
+- **[<code>POST</code> /projects/boards/:projectId](POST_projects_boards_projectId.md)** - Create project board.
+- **[<code>DELETE</code> /projects/boards/:projectId/:boardID](DELETE_projects_boards_projectId_boardID.md)** - Delete project board.
 
 #### [Requirements]
 - **[<code>POST</code> /requirements/viewfolder](POST_requirements_viewfolder.md)** - Show all files of a target folder.
