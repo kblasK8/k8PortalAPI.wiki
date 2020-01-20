@@ -1,17 +1,5 @@
 # BBPortal REST API v1
 
-## Overview
-
-BBPortal is a REST API that receives and sends data to manage Bold Business employee transactions in the web portal. The BBPortal API provides functionality to different modules and able to use in different platforms. The design of the API applies the JSON web token authorization for security purposes.
-
-## Tech stack
-- ExpressJS - NodeJS framework used for routing, receiving and sending data
-- MongoDB - a NoSQL Database
-- NGINX - HTTP web server to serve a proxy for NodeJS and render the frontend web pages.
-- NodeJS - Runtime backend server for javascript
-- NPM - Node Package Manager
-- PM2 - Daemon process manager for NodeJS
-
 ## API Versioning
 The first part of the URI path specifies the API version you wish to access in the format `v{version_number}`. 
 For example, version 1 of the API is accessible via:
