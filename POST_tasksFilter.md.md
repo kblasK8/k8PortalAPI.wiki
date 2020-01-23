@@ -20,7 +20,7 @@ plan_start_date | string | N | Task plan start date
 plan_end_date | string | N | Task plan end date
 actual_start_date | string | N | Task actual start date
 actual_end_date | string | N | Task actual end date
-status | string | N | Task status. Option values are ['Pending', 'On-Going', 'Review', 'Done', 'QA', 'UAT', 'Closed'].
+status | string | N | Task status
 resource | array | N | Task resource assignment. Object should be<br /> { "name": { "first_name": "value", "last_name": "value" }, "id": "account_id_value" }
 jira | string | N | Jira name
 jira_url | string | N | Jira URL
