@@ -127,12 +127,6 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>PUT</code> /idp/:idpId](PUT_idp_idpId.md)** - Update user's IDP.
 - **[<code>DELETE</code> /idp/:idpId](DELETE_idp_idpId.md)** - Delete user's IDP record.
 
-#### [Leave Request]
-- **[<code>POST</code> /leave-request](POST_leaveRequest.md)** - Create a user leave request.
-- **[<code>GET</code> /leave-request/:leaveRequestId](GET_leaveRequest_leaveRequestId.md)** - Returns all leave requests of a single user.
-- **[<code>PUT</code> /leave-request/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
-- **[<code>DELETE</code> /leave-request/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
-
 #### [Project]
 - **[<code>GET</code> /projects](GET_projects.md)** - Returns all project list.
 - **[<code>POST</code> /projects](POST_projects.md)** - Create a project.
@@ -223,3 +217,10 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>PUT</code> /holiday/:holidayId](PUT_holiday_holidayId.md)** - Update holiday record.
 - **[<code>DELETE</code> /holiday/:holidayId](DELETE_holiday_holidayId.md)** - Delete holiday record.
 - **[<code>POST</code> /holidayFilter](POST_holidayFilter.md)** - Search holiday based on attributes.
+
+#### [Leave Request]
+- **[<code>POST</code> /leave-request](POST_leaveRequest.md)** - Create a user leave request.
+- **[<code>GET</code> /leave-request/:leaveRequestId](GET_leaveRequest_leaveRequestId.md)** - Returns all leave requests of a single user.
+- **[<code>PUT</code> /leave-request/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
+- **[<code>DELETE</code> /leave-request/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
+
