@@ -113,17 +113,6 @@ If invalid token value, no authorization header exist or disabled account then t
 The following endpoints are the functionalities of K8Portal and subdivided by module.
 
 ### 1. Project Management
-#### [Accounts]
-- **[<code>GET</code> /accounts/me](GET_accounts_me.md)** - Returns account information based on token.
-- **[<code>GET</code> /accounts](GET_accounts.md)** - Returns all user accounts.
-- **[<code>POST</code> /accounts](POST_accounts.md)** - Create a user account.
-- **[<code>GET</code> /accounts/:accountId](GET_accounts_accountId.md)** - Returns a single user information.
-- **[<code>POST</code> /accounts/:accountId](POST_accounts_accountId.md)** - Update user account information.
-- **[<code>DELETE</code> /accounts/:accountId](DELETE_accounts_accountId.md)** - Disable user account.
-- **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)** - Returns all user under a specific department.
-- **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
-- **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
-
 #### [Departments]
 - **[<code>GET</code> /departments](GET_departments.md)** - Returns all work departments.
 - **[<code>POST</code> /departments](POST_departments.md)** - Create a department.
@@ -214,3 +203,23 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /assets](GET_assets.md)** - Returns all assets.
 - **[<code>POST</code> /assets](POST_assets.md)** - Create an asset.
 - **[<code>PUT</code> /assets/:assetId](PUT_assets_assetId.md)** - Update an asset.
+
+### 3. Human Resource Information System
+#### [Accounts]
+- **[<code>GET</code> /accounts/me](GET_accounts_me.md)** - Returns account information based on token.
+- **[<code>GET</code> /accounts](GET_accounts.md)** - Returns all user accounts.
+- **[<code>POST</code> /accounts](POST_accounts.md)** - Create a user account.
+- **[<code>GET</code> /accounts/:accountId](GET_accounts_accountId.md)** - Returns a single user information.
+- **[<code>POST</code> /accounts/:accountId](POST_accounts_accountId.md)** - Update user account information.
+- **[<code>DELETE</code> /accounts/:accountId](DELETE_accounts_accountId.md)** - Disable user account.
+- **[<code>GET</code> /accounts/department/:department](GET_accounts_department_department.md)** - Returns all user under a specific department.
+- **[<code>GET</code> /accounts/type/:type](GET_accounts_type_type.md)** - Returns all user under a specific type.
+- **[<code>POST</code> /accounts/search/filter](POST_accounts_search_filter.md)** - Search user based on user's attributes.
+
+#### [Holiday]
+- **[<code>GET</code> /holiday](GET_holiday.md)** - Returns all holiday records.
+- **[<code>POST</code> /holiday](POST_holiday.md)** - Create a holiday record.
+- **[<code>GET</code> /holiday/:holidayId](GET_holiday_holidayId.md)** - Returns a single holiday record.
+- **[<code>PUT</code> /holiday/:holidayId](PUT_holiday_holidayId.md)** - Update holiday record.
+- **[<code>DELETE</code> /holiday/:holidayId](DELETE_holiday_holidayId.md)** - Delete holiday record.
+- **[<code>POST</code> /holidayFilter](POST_holidayFilter.md)** - Search holiday based on attributes.
