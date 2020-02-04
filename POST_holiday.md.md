@@ -17,7 +17,6 @@ name | string | Y | Holiday name
 holiday_date | string | Y | Holiday date
 type | string |  N | Holiday type ['Regular', 'Special non-working'].
 country | string | N | Holiday country ['PH', 'US'].
-year | string | N | Holiday date's year
 
 ## Example
 ### Request URL
@@ -30,8 +29,7 @@ year | string | N | Holiday date's year
     "name" : "Christmas day",
     "holiday_date" : "2020-12-25",
     "type" : "Regular",
-    "country" : "PH",
-    "year" : "2020"
+    "country" : "PH"
 }
 ```
 
