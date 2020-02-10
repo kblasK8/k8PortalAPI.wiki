@@ -224,3 +224,9 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>PUT</code> /leave-request/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
 - **[<code>DELETE</code> /leave-request/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
 
+#### [Leave Type]
+- **[<code>GET</code> /leaveTypes](GET_leaveTypes.md)** - Get all leave types.
+- **[<code>POST</code> /leaveTypes](POST_leaveTypes.md)** - Create a leave type.
+- **[<code>GET</code> /leaveTypes/:leaveTypeID](GET_leaveTypes_leaveTypeID.md)** - Returns a leave type record.
+- **[<code>PUT</code> /leaveTypes/:leaveTypeID](PUT_leaveTypes_leaveTypeID.md)** - Update a leave type record.
+- **[<code>DELETE</code> /leaveTypes/:leaveTypeID](DELETE_leaveTypes_leaveTypeID.md)** - Delete a leave type record.
