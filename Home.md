@@ -219,8 +219,8 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>POST</code> /holidayFilter](POST_holidayFilter.md)** - Search holiday based on attributes.
 
 #### [Leave Request]
-- **[<code>GET</code> /leaveRequest(GET_leaveRequest.md)** - Get all leave requests.
-- **[<code>POST</code> /leaveRequest(POST_leaveRequest.md)** - Create a user leave request.
+- **[<code>GET</code> /leaveRequest](GET_leaveRequest.md)** - Get all leave requests.
+- **[<code>POST</code> /leaveRequest](POST_leaveRequest.md)** - Create a user leave request.
 - **[<code>GET</code> /leaveRequest/:leaveRequestId](GET_leaveRequest_leaveRequestId.md)** - Returns all leave requests of a single user.
 - **[<code>PUT</code> /leaveRequest/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
 - **[<code>DELETE</code> /leaveRequest/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
