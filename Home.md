@@ -230,3 +230,10 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>GET</code> /leaveTypes/:leaveTypeID](GET_leaveTypes_leaveTypeID.md)** - Returns a leave type record.
 - **[<code>PUT</code> /leaveTypes/:leaveTypeID](PUT_leaveTypes_leaveTypeID.md)** - Update a leave type record.
 - **[<code>DELETE</code> /leaveTypes/:leaveTypeID](DELETE_leaveTypes_leaveTypeID.md)** - Delete a leave type record.
+
+#### [Shift]
+- **[<code>GET</code> /shift](GET_shift.md)** - Get all Shifts.
+- **[<code>POST</code> /shift](POST_shift.md)** - Create a shift.
+- **[<code>GET</code> /shift/:shiftId](GET_shift_shiftId.md)** - Returns a shift record.
+- **[<code>PUT</code> /shift/:shiftId](PUT_shift_shiftId.md)** - Update a shift record.
+- **[<code>DELETE</code> /shift/:shiftId](DELETE_shift_shiftId.md)** - Delete a shift record.
