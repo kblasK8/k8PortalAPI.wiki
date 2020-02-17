@@ -17,7 +17,7 @@ Field | Description
 ## Example
 ### Request URL
 
-    http://portal.boldbusiness.com/api/v1/leaveRequest/5e4a916046442c189e60a01f
+    http://portal.boldbusiness.com/api/v1/leaveRequest/5e4aa3d8bb214d19ab25556d
 
 ### Response
 ``` json
@@ -25,12 +25,12 @@ Field | Description
     "status": [
         "Pending"
     ],
-    "_id": "5e4a916046442c189e60a01f",
+    "_id": "5e4aa3d8bb214d19ab25556d",
     "start_date": "2020-06-08T00:00:00.000Z",
     "end_date": "2020-06-13T00:00:00.000Z",
-    "remarks": "Tinatamad ako",
+    "remarks": "Not feeling well.",
     "total_count": 4,
-    "created_date": "2020-02-17T13:13:04.441Z",
+    "created_date": "2020-02-17T14:31:52.569Z",
     "requestor_fullname": "juander pedro",
     "approver_fullname": "juander pedro",
     "leave_type_name": "Vacation Leave"
