@@ -1,6 +1,6 @@
 # API Endpoint
 
-    DELETE /leave-request/:leaveRequestId
+    DELETE /leaveRequest/:leaveRequestId
     
 Delete user's leave request.
 
@@ -17,7 +17,7 @@ Field | Description
 ## Example
 ### Request URL
 
-    http://portal.boldbusiness.com/api/v1/leave-request/5dd486949381642f30b87b1f
+    http://portal.boldbusiness.com/api/v1/leaveRequest/5e4a916046442c189e60a01f
 
 ### Response
 ``` json
