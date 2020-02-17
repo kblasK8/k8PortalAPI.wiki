@@ -1,6 +1,6 @@
 # API Endpoint
 
-    PUT /leave-request/:leaveRequestId
+    PUT /leaveRequest/:leaveRequestId
     
 Update user's leave request.
 
@@ -17,16 +17,13 @@ Field | Description
 
 Field | Data Type | Required | Description
 --- | --- | --- | ---
-type | string | Y | Leave type<br>['Vacation Leave', 'Sick Leave', 'Half Day (AM)', 'Half Day (PM)', 'Emergency Leave', 'Emergency Leave (AM)'']
-start_date | date | Y | Leave start date
-end_date | date |  Y | Leave end date
-time_off | string | Y | Leave time off<br>['Unpaid', 'Paid']
-remarks | string | Y | Leave description or remarks
-approver | string | Y | User's leave approver name
-approver_id | string | Y | User's leave approver ID
-requestor | string | Y | User's requestor name
-requestor_id | string | Y | User's unique ID
-status | string | Y | Leave status name<br>['Pending', 'Approved', 'Declined', 'Voided']
+start_date | string | Y | Leave start date
+end_date | string | Y | Leave end date
+leave_type_id | date |  Y | Leave type ID
+remarks | string | Y | Reason or remarks
+approver_id | string | Y | Account's Manager ID
+requestor_id | string | Y | Account ID
+status | string | N | Leave status ['Pending', 'Approved', 'Rejected']. Default is 'Pending'.
 
 ## Example
 ### Request URL
@@ -35,10 +32,25 @@ status | string | Y | Leave status name<br>['Pending', 'Approved', 'Declined', '
 
 ### Request Body
 ``` json
-
+{
+    "remarks" : "Not feeling well. Upset stomach."
+}
 ```
 
 ### Response
 ``` json
-
+{
+    "status": [
+        "Pending"
+    ],
+    "_id": "5e4aa3d8bb214d19ab25556d",
+    "start_date": "2020-06-08T00:00:00.000Z",
+    "end_date": "2020-06-13T00:00:00.000Z",
+    "remarks": "Not feeling well. Upset stomach.",
+    "total_count": 4,
+    "created_date": "2020-02-17T14:31:52.569Z",
+    "requestor_fullname": "juander pedro",
+    "approver_fullname": "juander pedro",
+    "leave_type_name": "Vacation Leave"
+}
 ```
