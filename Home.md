@@ -225,6 +225,12 @@ The following endpoints are the functionalities of K8Portal and subdivided by mo
 - **[<code>PUT</code> /leaveRequest/:leaveRequestId](PUT_leaveRequest_leaveRequestId.md)** - Update user's leave request.
 - **[<code>DELETE</code> /leaveRequest/:leaveRequestId](DELETE_leaveRequest_leaveRequestId.md)** - Delete user's leave request.
 
+#### [Leave Master]
+- **[<code>GET</code> /leaveMaster](GET_leaveMaster.md)** - Get all leave master data.
+- **[<code>POST</code> /leaveMaster](POST_leaveMaster.md)** - Create a user leave master data.
+- **[<code>GET</code> /leaveMaster/:leaveMasterId](GET_leaveMaster_leaveMasterId.md)** - Returns leave master data of a single user.
+- **[<code>PUT</code> /leaveMaster/:leaveMasterId](PUT_leaveMaster_leaveMasterId.md)** - Update user's leave master.
+
 #### [Leave Type]
 - **[<code>GET</code> /leaveTypes](GET_leaveTypes.md)** - Get all leave types.
 - **[<code>POST</code> /leaveTypes](POST_leaveTypes.md)** - Create a leave type.
