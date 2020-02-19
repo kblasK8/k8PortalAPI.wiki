@@ -17,7 +17,7 @@ Field | Data Type | Required | Description
 name | string | Y | Shift name
 start_time | string | Y | Shift start time. Use Military time.
 end_time | string | Y | Shift end time. Use Military time.
-day_offs | array | Y | Day offs of employee. Use weekday index instead (Ex. 0 = Monday, 1 = Tuesday, etc.).
+day_offs | array | Y | Day offs of employee. Use weekday index instead (Ex. 0 = Sunday, 1 = Monday, etc.).
 
 ## Example
 ### Request URL
